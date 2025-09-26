@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diaz Beauty Services</title>
+    <style>
+        /* Global Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #87CEEB;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #000000; 
+            padding: 24px;
+            text-align: center;
+        }
+
+        header nav ul {
+            list-style: none;
+        }
+
+        header nav ul li {
+            display: inline-block;
+            margin-right: 20px;
+        }
+
+        header nav a {
+            color: #ff00ff;
+            text-decoration: none;
+        }
+
+        /* Services Styles */
+        #services {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .service-card {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 80%;
+        }
+
+        .service-card h2 {
+            margin-top: 0;
+        }
+
+        /* Booking Styles */
+        #booking {
+            padding: 20px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="email"], select {
+            width: 100%;
+            height: 40px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background-color: #FFC5C5; /* Rose Pink */
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #FFC5C5; /* Rose Pink */
+            padding: 10px;
+            text-align: center;
+            color: #fff;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="                    
+                <li><a href="#services">Services</a></li>
+                <li><a href="                      
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="services">
+        <h1>Our Services</h1>
+        <div class="service-card">
+            <h2>Hair Styling</h2>
+            <p>Expert hair styling services to make you look and feel amazing.</p>
+        </div>
+        <div class="service-card">
+            <h2>Makeup</h2>
+            <p>Professional makeup services for any occasion.</p>
+        </div>
+        <div class="service-card">
+            <h2>Nail Care</h2>
+            <p>Manicures, pedicures, and nail art to pamper you.</p>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h1>Book an Appointment</h1>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="service">Service:</label>
+            <select id="service" name="service">
+                <option value="hair-styling">Hair Styling</option>
+                <option value="makeup">Makeup</option>
+                <option value="nail-care">Nail Care</option>
